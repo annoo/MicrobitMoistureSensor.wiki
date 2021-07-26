@@ -15,6 +15,7 @@ Moisture sensor = vocht sensor
 - flickering heart
 - nametag
 - A + B + secret message
+- shake dobbelsteen
 ## basic electronics
 - uitleg microbit
     - batterij
@@ -29,5 +30,11 @@ Moisture sensor = vocht sensor
 - met de nagels
 - met de schroeven in de microbit
     - kopkes in de microbit, anders teveel pinnen mee
+
+### actual need to knows
+- pulsen met 3v
+- analog in
+- radio
+- genormaliseerde waarde
 
 
