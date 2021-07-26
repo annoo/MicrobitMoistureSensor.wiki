@@ -24,8 +24,10 @@ Moisture sensor = vocht sensor
 - weerstand / geleiding meten met een multimeter ?
 - voltage meten met een multimeter
 - pas op SHORT CIRCUIT
+- iets over roest ?
 ## basic making
 - met de nagels
 - met de schroeven in de microbit
+    - kopkes in de microbit, anders teveel pinnen mee
 
 
